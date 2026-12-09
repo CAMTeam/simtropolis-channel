@@ -52,7 +52,7 @@
     "human-interval": "^2.0.1",
     "marked": "^16.4.1",
     "memfs": "^4.15.0",
-    "minimatch": "^10.0.1",
+    "minimatch": "^11.0.10",
     "mocha": "^11.0.1",
     "tsx": "^4.19.2",
     "yazl": "^3.3.1"
